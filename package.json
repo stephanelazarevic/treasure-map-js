@@ -1,0 +1,15 @@
+{
+  "name": "treasure-map",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Treasure map kata in JS with clean architecture.",
+  "scripts": {
+    "start": "node src/interfaces/controllers/cli.js",
+    "run": "node src/interfaces/controllers/cli.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
